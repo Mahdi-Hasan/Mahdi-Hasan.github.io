@@ -1,133 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio Site</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav id="navbar">
-      <ul>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#experiences">Experiences</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#interests">Interests</a></li>
-      </ul>
-    </nav>
-
-    <!-- Header Section -->
-    <header id="header">
-      <div class="profile-container">
-        <img
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzBXNuO6PezhC18aYH_2cYtS0I7KbxoKYdwA&s"
-          alt="Profile Image"
-          class="profile-img"
-        />
-      </div>
-      <h1>My Portfolio</h1>
-      <p>Welcome to my personal website</p>
-    </header>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-      <h2>About Me</h2>
-      <p>
-        Hello! I am [Your Name], a web developer passionate about creating
-        beautiful and functional websites. I love exploring new technologies and
-        turning ideas into reality.
-      </p>
-    </section>
-
-    <!-- Experiences Section -->
-    <section id="experiences" class="section">
-      <h2>Experiences</h2>
-      <div class="experience-item">
-        <h3>Software Engineer</h3>
-        <p>Company Name (2020 - Present)</p>
-        <p>
-          Developed web applications and collaborated with cross-functional
-          teams to deliver high-quality software.
-        </p>
-      </div>
-      <div class="experience-item">
-        <h3>Intern</h3>
-        <p>Company Name (2019 - 2020)</p>
-        <p>
-          Worked on front-end development projects and gained hands-on
-          experience in modern web technologies.
-        </p>
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section">
-      <h2>Education</h2>
-      <div class="education-item">
-        <h3>Bachelor of Science in Computer Science</h3>
-        <p>University Name (2016 - 2020)</p>
-      </div>
-      <div class="education-item">
-        <h3>High School Diploma</h3>
-        <p>School Name (2014 - 2016)</p>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>HTML, CSS, JavaScript</li>
-        <li>React, Vue, Angular</li>
-        <li>Python, Java</li>
-        <li>Team Collaboration</li>
-      </ul>
-    </section>
-
-    <!-- Interests Section -->
-    <section id="interests" class="section">
-      <h2>Interests</h2>
-      <p>
-        I enjoy coding, exploring new technologies, reading tech blogs, and
-        participating in hackathons. Outside of tech, I love photography and
-        hiking.
-      </p>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-      <h2>Contact Me</h2>
-      <div class="visitor-count">
-        <p>Total Visitors: <span id="visitorCount">0</span></p>
-      </div>
-      <form id="contactForm">
-        <div class="form-group">
-          <input type="text" id="name" name="name" placeholder="Your Name" required>
-        </div>
-        <div class="form-group">
-          <input type="email" id="email" name="email" placeholder="Your Email" required>
-        </div>
-        <div class="form-group">
-          <textarea id="message" name="message" placeholder="Your Message" required></textarea>
-        </div>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
-
-    <!-- Footer Section -->
-    <footer id="footer">
-      <p>&copy; 2025 [Your Name]. All rights reserved.</p>
-    </footer>
-
-    <!-- Add these before closing body tag -->
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script>
-      (function() {
-        emailjs.init("ZUI-zIB0ljK1n-yKb"); // Add your EmailJS public key here
-      })();
-    </script>
-    <script src="main.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehedi Hasan</title>
+<meta name="description" content="Mehedi Hasan · Full-Stack Software & Product Engineer">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.min.css">
+<style>
+  body { margin: 0; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { background: #0d1117; } }
+  .markdown-body { box-sizing: border-box; max-width: 1012px; margin: 0 auto; padding: 32px 16px; }
+  .markdown-body img { background: transparent; }
+  #status { text-align: center; }
+</style>
+</head>
+<body>
+<main id="readme" class="markdown-body">
+  <p id="status">Loading… or view it on <a href="https://github.com/Mahdi-Hasan">github.com/Mahdi-Hasan</a>.</p>
+</main>
+<script>
+// Renders the live profile README from github.com/Mahdi-Hasan/Mahdi-Hasan.
+(async () => {
+  const owner = 'Mahdi-Hasan', repo = 'Mahdi-Hasan';
+  const raw = `https://raw.githubusercontent.com/${owner}/${repo}/HEAD/`;
+  const blob = `https://github.com/${owner}/${repo}/blob/HEAD/`;
+  const root = document.getElementById('readme');
+  try {
+    const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/readme`, {
+      headers: { Accept: 'application/vnd.github.html+json' },
+    });
+    if (!res.ok) throw new Error(res.status);
+    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+    const body = doc.querySelector('.markdown-body') || doc.body;
+    const isRelative = (u) => u && !/^([a-z][a-z0-9+.-]*:|\/\/|#)/i.test(u);
+    body.querySelectorAll('img[src]').forEach((img) => {
+      const src = img.getAttribute('src');
+      if (isRelative(src)) img.src = raw + src.replace(/^\.?\//, '');
+    });
+    body.querySelectorAll('a[href]').forEach((a) => {
+      const href = a.getAttribute('href');
+      if (isRelative(href)) a.href = blob + href.replace(/^\.?\//, '');
+    });
+    root.innerHTML = body.innerHTML;
+  } catch (e) {
+    document.getElementById('status').innerHTML =
+      'Could not load the profile. View it on <a href="https://github.com/Mahdi-Hasan">github.com/Mahdi-Hasan</a>.';
+  }
+})();
+</script>
+</body>
 </html>
